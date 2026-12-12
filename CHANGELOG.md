@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.2](https://github.com/jamestelfer/autoport/compare/v1.0.1...v1.0.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency go to v1.27.5 ([#11](https://github.com/jamestelfer/autoport/issues/11)) ([4d33080](https://github.com/jamestelfer/autoport/commit/4d33080d64ec4239756206b05ec5e8ad9a15c20a))
+* **deps:** update dependency goreleaser to v2.20.5 ([#12](https://github.com/jamestelfer/autoport/issues/12)) ([a860bd2](https://github.com/jamestelfer/autoport/commit/a860bd26518b2a1cb7979ef4bc5b2dec25866e93))
+* **deps:** update jdx/mise-action action to v5.5.0 ([#10](https://github.com/jamestelfer/autoport/issues/10)) ([1a380f3](https://github.com/jamestelfer/autoport/commit/1a380f3c026e99dd3a23bf0d14cc657eb4c99bb8))
+
 ## [1.0.1](https://github.com/jamestelfer/autoport/compare/v1.0.0...v1.0.1) (2026-12-04)
 
 
