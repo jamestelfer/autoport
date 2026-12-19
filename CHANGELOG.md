@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.3](https://github.com/jamestelfer/autoport/compare/v1.0.2...v1.0.3) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update jdx/mise-action action to v5.6.0 ([#14](https://github.com/jamestelfer/autoport/issues/14)) ([52d0f61](https://github.com/jamestelfer/autoport/commit/52d0f610f993061d3b41d15b584287093568114f))
+* **deps:** update mise packages ([#16](https://github.com/jamestelfer/autoport/issues/16)) ([e3b789f](https://github.com/jamestelfer/autoport/commit/e3b789fd9e44ffe253abfe27fd1af0cef0ff9881))
+
 ## [1.0.2](https://github.com/jamestelfer/autoport/compare/v1.0.1...v1.0.2) (2026-12-12)
 
 
